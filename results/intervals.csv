@@ -1,0 +1,6 @@
+contrast,draws,lower_pp,upper_pp
+decision_record,5000,4.77,6.87
+flip_record,5000,16.83,26.54
+decision_views,5000,4.73,6.91
+wording_templates,5000,3.25,14.16
+tcp_cities,5000,3.77,4.87

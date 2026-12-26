@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.env
+runs/
+/data/*
+!/data/SHA256SUMS
+!/data/archived-items.csv.gz
+!/data/bootstrap-5000.npz
+!/data/tcp-cluster-counts.json.gz
+*.log

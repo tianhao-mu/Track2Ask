@@ -1,0 +1,18 @@
+Group,Method,Decision,Strict,Paraphrase decision,Paraphrase strict,Flip decision
+Baseline,Direct action,48.77,24.88,44.41,21.32,15.22
+Baseline,Vehicle QA,72.38,45.96,63.60,31.20,17.49
+Baseline,Rules,89.00,80.83,81.18,65.90,64.76
+Baseline,Retrieval,78.96,56.74,68.61,33.89,30.51
+Baseline,Full history,85.31,71.30,78.36,57.81,46.33
+Baseline,Full history + cues,89.04,80.75,81.33,65.80,64.50
+Baseline,Structured Extraction,83.23,66.81,77.08,53.92,35.76
+Baseline,LoRA-DST,91.04,83.85,85.23,73.17,70.57
+Baseline,Overwrite,88.83,79.80,84.40,70.91,58.60
+Baseline,Diable-style,86.37,72.74,81.53,62.59,50.52
+Baseline,Soft joint edits,90.51,83.80,86.52,76.53,65.45
+Ablation,SIT field edits,91.22,84.22,87.69,78.96,69.42
+Ablation,Both prior turns,92.33,86.77,87.40,77.21,74.61
+Ablation,Intent-based selection,93.37,89.03,89.18,81.20,80.25
+Ablation,Decision-based selection,93.34,89.03,89.16,81.27,80.05
+Ablation,SIT w/o cues,89.66,80.14,86.03,72.36,72.38
+Ours,SIT,94.84,91.98,91.96,86.77,86.12
